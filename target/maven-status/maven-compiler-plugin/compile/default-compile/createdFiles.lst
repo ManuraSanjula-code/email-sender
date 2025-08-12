@@ -1,0 +1,8 @@
+com/vse/emailsender/EmailSender.class
+com/vse/emailsender/EmailConfig.class
+com/vse/emailsender/EmailService.class
+com/vse/emailsender/LeaveRequest.class
+com/vse/emailsender/Employee.class
+com/vse/emailsender/EmployeeNotificationService.class
+com/vse/emailsender/MovementRequest.class
+com/vse/emailsender/EmailService$1.class
